@@ -1,0 +1,21 @@
+algoritmo "mediaPonderada"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Faça um algoritmo que leia três notas de um aluno, calcule e escreva a média final deste aluno. Considerar que a média é ponderada e que o peso das notas é 2, 3 e 5.
+// Data atual : 28/08/2026
+var
+  nota1, nota2, nota3, resultado: inteiro
+
+inicio
+
+  Escreval("Digite o valor da primeira nota:")
+  leia(nota1)
+  Escreval("Digite o valor da segunda nota:")
+  leia(nota2)
+  Escreval("Digite o valor da terceira nota:")
+  leia(nota3)
+
+  resultado <- (nota1 * 2 + nota2 * 3 + nota3 * 5) / 10
+
+  Escreval("a média final ponderada deste aluno é " resultado)
+fimalgoritmo

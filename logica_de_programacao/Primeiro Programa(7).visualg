@@ -1,0 +1,25 @@
+algoritmo "Exercicio06"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Algortimo que expressa quantos dias que a pessoa viveu até hoje
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  idade: inteiro
+  dias_convertidos: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+  Escreval("Programa Dias que a pessoa viveu")
+  Escreval("Digite sua idade: ")
+  Leia(idade)
+  dias_convertidos<- idade*395
+  Escreval("A quantidade de dias que voce viveu é: ", dias_convertidos)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

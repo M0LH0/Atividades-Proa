@@ -1,0 +1,29 @@
+algoritmo "quadradoDaSomaDosValores"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Algoritmo que expressa a soma dos quadrados dos tres valores digitados
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  a, b, c: inteiro
+  resultado: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+  Escreval("Programa do quadrado da soma dos valores")
+  Escreval("Digite o primeiro valor: ")
+  Leia(a)
+  Escreval("Digite o segundo valor: ")
+  Leia(b)
+  Escreval("Digite o terceiro valor: ")
+  Leia(c)
+  resultado<- (a+b+c)^2
+  Escreval("O resultado do quadrado da soma dos valores digitados é: ", resultado)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

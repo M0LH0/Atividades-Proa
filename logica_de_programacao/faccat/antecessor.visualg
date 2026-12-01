@@ -1,0 +1,25 @@
+algoritmo "antecessor"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Escreva um algoritmo para ler um valor (do teclado) e escrever(na tela) o seu antecessor
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+// Seção de Declarações das variáveis
+numero: inteiro
+antecessor: inteiro
+
+inicio
+// Seção de Comandos, procedimento, funções, operadores, etc...
+Escreval("Programa Antecessor")
+Escreval("Digite um número: ")
+Leia(numero)
+antecessor<- numero-1
+Escreval("O antecessor do número digitado é: " antecessor)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

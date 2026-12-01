@@ -1,0 +1,27 @@
+algoritmo "maiorValor"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição :  Ler 3 valores (considerando que não serão informados valores iguais) e escrever o maior deles
+// Data atual : 28/08/2026
+var
+  valor1, valor2, valor3: inteiro
+
+inicio
+
+  Escreval("Digite o primeiro valor:")
+  leia(valor1)
+  Escreval("Digite o segundo valor:")
+  leia(valor2)
+  Escreval("Digite o terceito valor")
+  leia(valor3)
+
+  se valor1 > valor2 e valor1 > valor3 entao
+    Escreval(valor1 " é o maior valor")
+  senao
+    se valor2 > valor1 e valor2 > valor3 entao 
+      Escreval(valor2 " é o maior valor")
+    senao
+      Escreval(valor3 " é o maior valor")
+    fimse
+  fimse
+fimalgoritmo

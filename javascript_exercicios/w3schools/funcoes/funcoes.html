@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Funções JS</h1>
+    <p id="troca"></p>
+    <script>
+        function troca() {
+            return "Troca de texto"
+        }
+        let conteudo = troca()
+        document.getElementById('troca').innerHTML = conteudo
+    </script>
+
+    <p id="multiplicacao"></p>
+    <p id="divisao"></p>
+    <p id="subtracao"></p>
+    <p id="adicao"></p>
+
+    <script src="js/subtracao.js"></script>
+    <script src="js/adicao.js"></script>
+    <script src="js/multiplicacao.js"></script>
+    <script src="js/divisao.js"></script>
+</body>
+
+</html>

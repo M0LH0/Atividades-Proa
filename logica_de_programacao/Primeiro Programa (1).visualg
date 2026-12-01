@@ -1,0 +1,23 @@
+algoritmo "EstruturaDeDecisaoSimples"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Exemplo de estrutura de decisão simples
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  idade: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+  Escreval("Digite a sua idade: ")
+  Leia(idade)
+  se idade < 18 entao
+    Escreval("é menor de idade")
+  fimse
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

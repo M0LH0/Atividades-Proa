@@ -1,0 +1,19 @@
+algoritmo "Tabuada_while"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Apresentar o total da soma obtida dos cem primeiros números inteiros (1+2+3+4+...+98+99+100)
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+soma, contador: inteiro
+
+inicio
+contador<-1
+enquanto contador<101 faca
+    soma<- soma + contador
+    escreval(soma)
+    contador<- contador + 1
+fimenquanto
+
+fimalgoritmo

@@ -1,0 +1,19 @@
+algoritmo "calculoVolume"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Escreva um algoritmo para ler as dimensões de um retângulo (base e altura), calcular e escrever a área do retângulo. 
+// Data atual : 28/08/2026
+var
+  base, altura, resultado: inteiro
+
+inicio
+
+  Escreval("Digite o valor da base do retângulo:")
+  leia(base)
+  Escreval("Digite o valor da altura do retângulo:")
+  leia(altura)
+
+  resultado<- base * altura
+
+  Escreval("o valor da área deste retângulo é: " resultado)
+fimalgoritmo

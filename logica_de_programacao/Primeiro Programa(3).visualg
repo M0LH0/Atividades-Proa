@@ -1,0 +1,28 @@
+algoritmo "Multiplicação"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Solicitar dois números, multiplicar e exibir o resultado
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+// Seção de Declarações das variáveis
+numero01: inteiro
+numero02: inteiro
+resultado: inteiro
+
+inicio
+// Seção de Comandos, procedimento, funções, operadores, etc...
+Escreval("Programa Multiplicação")
+Escreval("Digite o primeiro número (deve ser um número inteiro):")
+Leia(numero01)
+Escreval("Digite o segundo número (deve ser um número inteiro):")
+Leia(numero02)
+resultado<-numero01*numero02
+Escreval("A Multiplicação dos números digitados é: ",resultado)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

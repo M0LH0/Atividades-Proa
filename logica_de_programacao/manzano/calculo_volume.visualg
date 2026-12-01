@@ -1,0 +1,22 @@
+algoritmo "calculoVolume"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Elaborar um programa que calcule e apresente o volume de uma caixa retangular, por meio da fórmula VOLUME = COMPRIMENTO * LARGURA * ALTURA
+// Data atual : 28/08/2026
+var
+  volume, comprimento, largura, altura: inteiro
+
+inicio
+
+  Escreval("Digite o valor do comprimento:")
+  leia(comprimento)
+  Escreval("Digite o valor de largura:")
+  leia(largura)
+  Escreval("Digite o valor de altura:")
+  leia(altura)
+
+  volume <- comprimento * largura * altura
+
+  Escreval ("O volume do retângulo que apresenta as medidas digitadas será " volume)
+
+fimalgoritmo

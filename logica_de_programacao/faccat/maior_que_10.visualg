@@ -1,0 +1,23 @@
+algoritmo "maiorQue10"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Ler um valor e escrever a mensagem É MAIOR QUE 10! se o valor lido for maior que 10, caso contrário escrever NÃO É MAIOR QUE 10! 
+// Data atual : 28/08/2026
+var
+  valor: inteiro
+
+inicio
+
+  Escreval("Digite um número:")
+  leia(valor)
+
+  se valor > 10 entao
+    Escreval("É MAIOR QUE 10!")
+  senao
+    se valor < 10 entao
+      Escreval("NÃO É MAIOR QUE 10!")
+    senao
+      Escreval("É IGUAL A 10!")
+    fimse
+  fimse
+fimalgoritmo
