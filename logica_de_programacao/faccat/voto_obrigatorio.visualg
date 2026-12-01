@@ -1,0 +1,34 @@
+algoritmo "votoObrigatorio"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Ler o ano atual e o ano de nascimento de uma pessoa. Escrever uma mensagem que diga se ela poderá ou não votar este ano 
+// Autor : Liam Silva Pernambuco
+// Data atual : 02/09/2026
+
+var
+  // Seção de Declarações das variáveis
+  idade, ano_atual, ano_nascimento: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+  Escreval("Digite o ano atual: ")
+  Leia(ano_atual)
+  Escreval("Digite o ano de seu nascimento: ")
+  Leia(ano_nascimento)
+
+  idade <- ano_atual - ano_nascimento
+
+  se idade < 16 entao
+    Escreval("você não pode votar, pois sua idade é: " idade)
+  senao
+    se idade < 18 entao
+      Escreval("voto opcional, pois sua idade é: " idade)
+    senao
+      Escreval("voto obrigatório, pois sua idade é: " idade)
+    fimse
+  fimse
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

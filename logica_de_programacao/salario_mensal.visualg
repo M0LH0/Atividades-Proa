@@ -1,0 +1,28 @@
+algoritmo "salario_mensal"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Algortimo que expresse o total do salário por mês de uma pessoa
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  salario_hora: inteiro
+  horas_trabalhadas: inteiro
+  valor_total: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+    Escreval("Programa Salario Mensal")
+    Escreval("Digite o valor por hora que voce recebe: ")
+    Leia(salario_hora)
+    Escreval("Digite o total de horas trabalhadas no mês: ")
+    Leia(horas_trabalhadas)
+    valor_total<- salario_hora*horas_trabalhadas
+    Escreval("Seu salário total no mês é: ", valor_total)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Galeria Horizontal</title>
+</head>
+
+<body>
+    <div class="button">
+        <img src="img/voltar.png" alt="botão de voltar" id="avancar">
+        <div class="galeria">
+            <div>
+                <span><img src="img/textura_azul.png" alt="Imagem quadrada de uma textura da cor azul"></span>
+                <span><img src="img/textura_azulClaro.png"
+                        alt="Imagem quadrada de uma textura da cor azul claro"></span>
+                <span><img src="img/textura_verde_agua.png"
+                        alt="Imagem quadrada de uma textura da cor branca e cinza"></span>
+            </div>
+            <div>
+                <span><img src="img/textura_marromAmarelo.png"
+                        alt="Imagem quadrada de uma textura da cor marrom e amarela"></span>
+                <span><img src="img/textura_roxoAmarelo.png"
+                        alt="Imagem quadrada de uma textura da cor roxa e amarela"></span>
+                <span><img src="img/textura_roxoLaranja.png"
+                        alt="Imagem quadrada de uma textura da cor roxa e laranja"></span>
+            </div>
+        </div>
+        <img src="img/avancar.png" alt="botão de avançar" id="voltar">
+    </div>
+
+    <script>
+        let scrollContainer = document.querySelector(".galeria")
+        let btnVoltar = document.getElementById("voltar")
+        let btnAvancar = document.getElementById("avancar")
+
+        scrollContainer.addEventListener("whell", (evt) => {
+            evt.preventDefault();
+            scrollContainer.scrollLeft += evt.deltaY;
+        })
+
+    </script>
+
+</body>
+
+</html>

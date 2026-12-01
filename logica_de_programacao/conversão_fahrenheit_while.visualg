@@ -1,0 +1,16 @@
+algoritmo "conversão_fahrenheit_while"
+
+var
+  contador, conversao: inteiro
+
+inicio
+  contador<- 10
+  enquanto contador<101 faca
+    conversao<- (9*contador+160)/5
+    escreval("Celsius:", contador)
+    escreval("Fahrenheit:", conversao)
+    escreval("------------------------")
+    contador<- contador + 10
+  fimenquanto
+
+fimalgoritmo

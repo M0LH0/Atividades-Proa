@@ -1,0 +1,16 @@
+algoritmo "impares_while"
+
+var
+  contador: inteiro
+
+inicio
+  enquanto contador<21 faca
+    se contador mod 2 entao
+      escreval(contador)
+    senao
+      escreval("----")
+    fimse
+    contador<- contador + 1
+  fimenquanto
+
+fimalgoritmo

@@ -1,0 +1,25 @@
+algoritmo "trocaValores"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Ler dois valores (inteiros, reais ou caracteres) para as variáveis A e B, e efetuar a troca dos valores de forma que a variável A passe a possuir o valor da variável B e a variável B passe a possuir o valor da variável A. 
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+var
+  a, b, c: inteiro
+
+inicio
+
+Escreval("Digite o valor de a:")
+leia(a)
+Escreval("Digite o valor de b:")
+leia(b)
+
+c <- a
+a <- b
+b <- c
+
+Escreval ("Seguindo a troca das valores")
+Escreval("A variavel a retorna : " a)
+Escreval("A variavel b retorna : " b)
+
+fimalgoritmo

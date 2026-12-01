@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Js Outputs</h1>
+
+    <h2>Inner HTML</h2>
+    <p>O Inner Html altera tanto o texto quanto a tag</p>
+    <p id="html">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae impedit illo dolorum eaque, dignissimos veniam
+        ullam dolorem consequuntur in ipsa cumque voluptas sed alias similique maxime ipsam, necessitatibus
+        reprehenderit deserunt.</p>
+    <button type="button" onclick="document.getElementById('html').innerHTML = '<h3>TROCA</h3>'">Clique Aqui para mudar
+        tag e texto</button>
+    
+    <h2>Inner Text</h2>
+    <p>O Inner Text altera apenas o texto, não alterando a tag</p>
+    <p id="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi eum dolores neque tempore est voluptates aperiam totam voluptatibus numquam a. Porro eaque rerum pariatur facere corporis non ut voluptate magni.</p>
+    <button type="button" onclick="document.getElementById('text').innerText ='<h3>TROCA</h3>'">Clique aqui para mudar o texto</button>
+
+    <h2>Document write</h2>
+    <p>CUIDADO: este botão vai limpar todas as informações dentro do corpo da página para substituir para o conteúdo inserido no document.write()</p>
+    <button type="button" onclick="document.write(40 + 50)">Clique Aqui</button>
+
+    <h2>Window Alert</h2>
+    <p>Este botão irá disparar uma janela de alerta na página</p>
+    <button type="button" onclick="window.alert(6 + 7)">Clique Aqui</button>
+
+    <h2>Console log</h2>
+    <p>Esse botão exprime uma mensagem de alerta no console</p>
+    <button type="button" onclick="console.log('alerta')">Clique Aqui</button>
+
+    <h2>Print</h2>
+    <p>Este botão irá abrir uma tela de print, possibilitando a impressão da página html</p>
+    <button type="button" onclick="window.print()">Clique Aqui</button>
+</body>
+
+</html>

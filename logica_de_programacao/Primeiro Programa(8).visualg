@@ -1,0 +1,25 @@
+algoritmo "Exercicio09"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Algortimo que expresse o dobro da area de um quadrado
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  lado: inteiro
+  area_dobrada: inteiro
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+    Escreval("Programa dobro da area de um quadrado")
+    Escreval("Digite o valor de um dos lados de um quadrado: ")
+    Leia(lado)
+    area_dobrada<- (lado*lado)*2
+    Escreval("A area dobrada deste quadrado é: ", area_dobrada)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

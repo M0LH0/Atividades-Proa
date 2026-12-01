@@ -1,0 +1,28 @@
+algoritmo "volumeLata"
+// Disciplina : [Lógica de Programação com JavaScript]
+// Professor : Jailson Costa dos Santos
+// Descrição : Calcular e apresentar o valor do volume de uma lata de óleo
+// Autor : Liam Silva Pernambuco
+// Data atual : 28/08/2026
+
+var
+  // Seção de Declarações das variáveis
+  volume: real
+  altura: real
+  raio: real
+
+inicio
+  // Seção de Comandos, procedimento, funções, operadores, etc...
+  Escreval("Programa de calculo de volume de uma lata")
+  Escreval("Digite a altura da lata: ")
+  Leia(altura)
+  Escreval("Digite o valor do raio da lata")
+  Leia(raio)
+  volume<- 3.14 * (raio * raio) * altura
+  Escreva("O valor do volume da lata é: " volume)
+
+fimalgoritmo
+
+// Entrada
+// Processamento
+// Saída

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Type of</h1>
+
+    <p id="undefined"></p>
+    <p id="tipo"></p>
+
+    <script>
+        let text = "o tipo da variavel é " + typeof nome
+        document.getElementById('undefined').innerHTML = text
+        function tipo_var(){
+            let variavel = 121
+            let text = "o tipo da variavel é " + typeof variavel
+            document.getElementById('tipo').innerHTML = text
+        }
+        tipo_var()
+    </script>
+</body>
+</html>
