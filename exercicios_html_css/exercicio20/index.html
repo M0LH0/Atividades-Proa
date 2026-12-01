@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botões</title>
+</head>
+<body>
+    <h1>Botões html + js</h1>
+    <button type="button" onclick="cadastro()">Cadastrar</button>
+    <p id="cadastro"></p>
+    <button type="button">Editar</button>
+    <br>
+    <button type="button">Excluir</button>
+    <br>
+    <button type="button">Voltar</button>
+    <script>
+        function cadastro(){
+            document.getElementById('cadastro').innerHTML = "Cadastrado!"
+        }
+    </script>
+</body>
+</html>

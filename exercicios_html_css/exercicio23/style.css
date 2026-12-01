@@ -1,0 +1,19 @@
+h1{
+    font-size: 30px;
+    color: #76BF76;
+    text-align: center;
+}
+
+p{
+    font-size: 15px;
+    color: #76BF76;
+}
+
+body{
+    background-color: #0E260E;
+}
+
+div{
+    padding: 10px;
+    margin: 10px;
+}
